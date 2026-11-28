@@ -1,0 +1,10 @@
+{
+  "private": true,
+  "scripts": {
+    "check": "prettier --check index.html styles",
+    "format": "prettier --write index.html styles"
+  },
+  "devDependencies": {
+    "prettier": "^3.6.2"
+  }
+}
