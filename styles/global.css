@@ -1,1 +1,14 @@
-*,*::before,*::after{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif;color:#171717;background:#f5f4ef}a{color:inherit}
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #171717;
+  background: #f5f4ef;
+}
+a {
+  color: inherit;
+}
